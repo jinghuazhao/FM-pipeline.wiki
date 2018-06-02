@@ -15,4 +15,4 @@ qsub -S /bin/bash -V -N HRC -cwd -e HRC.err -o HRC.out -pe make 10 -q all.q /gen
 ```
 so the job is sent to the clusters instead. In this case, we specifies the shell (**-S**) with environment variables (**-V**), error message file (**-e**), log file (**-o**), threads (**-pe**) and queue (**-q**) whereas the last item is argument to `gcta-slct.sh` itself. If your system supports for GNU parallel, the syntax is similar.
 
-Although the analysis involves particular region is equivalent to this genomewide setup but with focus on particular regions, there is also a section in the script for analysis with respect to a list of regions when setting region=1 and using `st.bed` as described above.
+Although the analysis involves particular region is equivalent to this genomewide setup but with focus on particular regions, there is also a section in the script for analysis with respect to a list of regions when setting region=1 and using `st.bed`.
