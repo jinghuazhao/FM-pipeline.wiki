@@ -1,6 +1,6 @@
 While the pipeline was designed for regional association, this section describes whole-genome association using GCTA which might well be the vehicle to set up those regions.
 
-^ [WHOLE GENOME CONDITIONAL JOINT ANALYSIS](https://github.com/jinghuazhao/FM-pipeline/wiki/WHOLE-GENOME-CONDITIONAL-JOINT-ANALYSIS).
+* [WHOLE GENOME CONDITIONAL JOINT ANALYSIS](https://github.com/jinghuazhao/FM-pipeline/wiki/WHOLE-GENOME-CONDITIONAL-JOINT-ANALYSIS).
 
 The use of gene list from the analysis can compare to feeding SNPs and their p values from a GWAS into VEGAS2v2 as illustrated with [vegas2v2.sh](https://github.com/jinghuazhao/FM-pipeline/blob/master/vegas2v2.sh) where `interceptBed` utility from the [bedtools](http://bedtools.readthedocs.io/en/latest/) package is used. Note that instead of the 1000Genomes reference provided, we use our own.
 
