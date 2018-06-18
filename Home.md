@@ -13,4 +13,4 @@ and we perhaps would see an analogy here. However, more broadly software in [PW-
 
 **Suggested Reading**
 
-Schaid DJ, et al. (2018). From genome-wide associations to candidate causal variants by statistical fine-mapping. Nat Rev Genet.
+Schaid DJ, et al. (2018). From genome-wide associations to candidate causal variants by statistical fine-mapping. *Nat Rev Genet*.
