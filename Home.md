@@ -10,3 +10,7 @@ experiences with the pathway analysis option from command-line or [https://vegas
 > If a gene contains only one causal variant, then the inclusion of a large number of nonsignificant markers into the gene-based > test will dilute this gene’s significance.
 
 and we perhaps would see an analogy here. However, more broadly software in [PW-pipeline](https://github.com/jinghuazhao/PW-pipeline) can be used and in terms of LD information PASCAL will be useful.
+
+**Suggested Reading**
+
+Schaid DJ, et al. (2018). From genome- wide associations to candidate causal variants by statistical fine-mapping. Nat Rev Genet.
