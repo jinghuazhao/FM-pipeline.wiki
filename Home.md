@@ -13,4 +13,7 @@ and we perhaps would see an analogy here. However, more broadly software in [PW-
 
 **Suggested Reading**
 
+
+Deng Y, Pan W. (2018). Improved Use of Small Reference Panels for Conditional and Joint Analysis with GWAS Summary Statistics. Genetics 2018, 209(2):401-408; https://doi.org/10.1534/genetics.118.300813
+
 Schaid DJ, et al. (2018). From genome-wide associations to candidate causal variants by statistical fine-mapping. *Nat Rev Genet*.
