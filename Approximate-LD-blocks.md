@@ -1,3 +1,7 @@
 # Approximately independent LD blocks
 
-http://bitbucket.org/nygcresearch/ldetect
+It is necessary to use pip3,
+```bash
+sudo pip3 install ldetect
+```
+to install LDetect from http://bitbucket.org/nygcresearch/ldetect.
