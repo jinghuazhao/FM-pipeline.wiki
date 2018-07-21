@@ -1,4 +1,4 @@
-# Approximately independent LD blocks
+# Whole genome analysis using approximately independent LD blocks
 
 Regions as given at https://bitbucket.org/nygcresearch/ldetect-data are used to generate population-specific data as shown in 1KG/LD-blocks for European population.
 
