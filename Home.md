@@ -1,4 +1,4 @@
-This section describes an whole-genome association analysis using GCTA and HRC-imputed data for the EPIC-Norfolk study to set up regions as might be used for the pipeline.
+This section describes an whole-genome association analysis using GCTA on a HRC-imputed data for the EPIC-Norfolk study to set up regions as might be used for the pipeline.
 
 * [Whole-genome conditional/joint analysis](https://github.com/jinghuazhao/FM-pipeline/wiki/Whole-genome-conditional-joint-analysis)
 * [Whole genome analysis using approxmiately independent LD blocks](https://github.com/jinghuazhao/FM-pipeline/wiki/Whole-genome-analysis-using-approximate-LD-blocks).
