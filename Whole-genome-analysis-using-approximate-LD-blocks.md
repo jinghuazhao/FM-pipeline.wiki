@@ -6,7 +6,7 @@ if [ $clumping -eq 1 ]; then
    awk "NR>1{gsub(/chr/,"",$1);print}" $FM_location/1KG/EUR.bed > rlist-EURLD
 fi
 ```
-so he regions are defined and we proceed with
+so the regions are defined and we proceed with
 ```bash
 plink-1.9 --bfile $f \
           --clump $rt.tab --clump-range rlist-EURLD --clump-range-border 250 \
