@@ -16,7 +16,9 @@ plink-1.9 --bfile $f \
           --mac 50 \
           --out $f
 ```
-However, it is more involved with GCTA since it only works on a single region. To get around, we could reframe our algorithms as follows,
+However, it is more involved with GCTA since it only works on a single region. 
+
+We present a computationally efficient algorithms as follows,
 1. tag GWAS sumstats by AILD blocks;
 2. form trait-region pairs containing genomewide significant signals.
 3. extract lists of variants for each AILD region from the LD reference panel. This is feasible since they only use small storage space.
